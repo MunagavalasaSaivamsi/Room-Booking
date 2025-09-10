@@ -23,7 +23,7 @@ It prevents double-bookings, allows booking cancellations, and helps organizatio
 
 - Cancel existing bookings
 
-View all bookings
+- View all bookings
 
 ---
 
@@ -113,6 +113,5 @@ View all bookings
 {
   "roomId": 1,
   "checkIn": "2025-09-10T10:00:00",
-  "checkOut": "2025-09-10T12:00:00",
-  "status": ""
+  "checkOut": "2025-09-10T12:00:00"
 }
